@@ -1,16 +1,13 @@
-## Hi there 👋
+# 你好，我是凌熙~
 
-<!--
-**lingxi-x/lingxi-x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+这里是我的创作与项目主页。
 
-Here are some ideas to get you started:
+## 支持我的创作
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+我已在爱发电开通赞助主页，欢迎支持：
+👉 https://afdian.com/a/lingxiwind
+
+## 创作者认证声明
+
+本人已入驻爱发电平台，本 GitHub 主页即本人创作主页之一，
+上述爱发电主页由本人运营。
